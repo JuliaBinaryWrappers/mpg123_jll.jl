@@ -1,6 +1,6 @@
 name = "mpg123_jll"
 uuid = "3205ef68-7822-558b-ad0d-1b4740f12437"
-version = "1.33.4+0"
+version = "1.33.7+0"
 
 [deps]
 JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
