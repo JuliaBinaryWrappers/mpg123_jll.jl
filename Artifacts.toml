@@ -1,160 +1,536 @@
 [[mpg123]]
 arch = "aarch64"
-git-tree-sha1 = "fc42e31471c8932d8f468cd4f1e5f90700513c8c"
+git-tree-sha1 = "34508bcec9e94ef6d7abf7ac47fc234893232f4b"
 os = "macos"
+os_version = "20.0.0"
 
     [[mpg123.download]]
-    sha256 = "99c40bdf6015a47413902ccdab4511825a8c3959eaf0c7da599a3cc571ff7b64"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.aarch64-apple-darwin.tar.gz"
+    sha256 = "26d5d1fa6152c16b04dfd6cdceabaf20fa5196d1707c73ac71a7a38767e59822"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.aarch64-apple-darwin20.tar.gz"
 [[mpg123]]
 arch = "aarch64"
-git-tree-sha1 = "a26484e4e4b3c220503f80503b3700f22c0a0311"
+git-tree-sha1 = "40b4aecc9cb20c1727a4851412a62cd50f767e9d"
 libc = "glibc"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "23dc6f18b3fee43a061096829fdae613d20e32ee0d13ca7f0853f31548454a3d"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.aarch64-linux-gnu.tar.gz"
+    sha256 = "eb3f965f3b51726af491e85748b56a8acb6b07d7290a5b0362d1f028f652d2c8"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.aarch64-linux-gnu.tar.gz"
 [[mpg123]]
 arch = "aarch64"
-git-tree-sha1 = "c334810d5e9f01713159febdf036c9a549239340"
+git-tree-sha1 = "7f5e0d48d1a2444b0ca1a154ee74bfca6faee180"
 libc = "musl"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "13c9ad7d6b6453385576a8afaff4c25ae478d0f1ae836baad191de1f49cff04b"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.aarch64-linux-musl.tar.gz"
+    sha256 = "19bd094cb1c9268af95bdf8312fbe50b7cb5d36c283b56ded3aed7508a458a87"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.aarch64-linux-musl.tar.gz"
 [[mpg123]]
 arch = "aarch64"
-git-tree-sha1 = "45845f687e8516eb48288c6cb9df267d25ecb239"
+git-tree-sha1 = "b83bd8982e91bbe30304f7faf029799d6233c83a"
 os = "freebsd"
+os_version = "14.1.0"
 
     [[mpg123.download]]
-    sha256 = "57b60444391993f2e401a0c7dcbbaeab51937c5bf454237f4777ee0e76996079"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "8423334c37cc812f953665dbc94a874ed273076c37456166ee44463fa127bbc1"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.aarch64-unknown-freebsd14.1.tar.gz"
 [[mpg123]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "32d38c77c9b17b9ad1252e2b8cd9120eb5bc84c6"
+git-tree-sha1 = "a66e25bf2bcba23732f233b91951cf957383d6c7"
 libc = "glibc"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "f8d8e50d96af1ac04b5a96ce86c3949d96ef4f80388bafb06418063627f8aebc"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "2d90bce08ff310eea24007c66d7ee4945f0dbe6df4716616de8dd9a06d462df3"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.armv6l-linux-gnueabihf.tar.gz"
 [[mpg123]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "4e13fd321eb1e76d27ee32c764f85dbcee8373d2"
+git-tree-sha1 = "5a6c66f7f5740da21eae83893635b4ef0d18c474"
 libc = "musl"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "4ed2a912602fa97bbc70b887d34bf863d5e0c86dbb431947482a6b94bb9a3ad9"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "d00460e4d0385b5d9b669393440f064280de7ce198c885120c125293f5ad3657"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.armv6l-linux-musleabihf.tar.gz"
 [[mpg123]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "4f19666031271ee4dab8efe0f5b1ef7f8ffbde2c"
+git-tree-sha1 = "d3f1bbabad42e9e54152fc70cd9ef7e86a4b1d7e"
 libc = "glibc"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "f60ae9e862e62d42d8050ca053384bc3f0eafb4276797415869dc934ae3ef211"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "9d959a6f6d749975c150d2eb26f4ff88d1eb44da82240fe520b7a266cded60c6"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.armv7l-linux-gnueabihf.tar.gz"
 [[mpg123]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "ed41597410f8607b822ab360239d7f16115ab019"
+git-tree-sha1 = "a314f3ec471af77fe56b96f4f121957024e86f85"
 libc = "musl"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "129e5705491eec96945a86a7ebba9a712e07a0636c842beae15d780937980ef0"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "2dfbe24010786a2dbbf91cbf3cceb3c1804a70a601736cdbea1ad82fbc20fa4f"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.armv7l-linux-musleabihf.tar.gz"
 [[mpg123]]
 arch = "i686"
-git-tree-sha1 = "1e9b79d68fd71043b82fc6fc271d8a92a0c64d5a"
+git-tree-sha1 = "7ceb57837cfa354839d9cfca0c814dc0246fa936"
 libc = "glibc"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "4fdf6203195c9470c8096e725db94c477ba368ce38c437bd33cd99e17aaf2a18"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.i686-linux-gnu.tar.gz"
+    sha256 = "4cbcb035adcb316286bb79555a8bef0348b653754cfbcd75ec0f611c3b100f41"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.i686-linux-gnu.tar.gz"
 [[mpg123]]
 arch = "i686"
-git-tree-sha1 = "bb3248714ffd82d1884c970e0bde3bc9af737b27"
+git-tree-sha1 = "5ea9544eee053cdab97ef9962ce495bdaa84b999"
 libc = "musl"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "87643abf698d0449b59913b4d78ee57e2368b4f3b4473b1e3fd11efe773bf850"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.i686-linux-musl.tar.gz"
+    sha256 = "7a137304e51eb9a968ba73260f6209e03a8c718589a9be5d5a887b7bcb659da9"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.i686-linux-musl.tar.gz"
 [[mpg123]]
 arch = "i686"
-git-tree-sha1 = "1b316283790b56f4e3d37d8a5a58ba490753c917"
+git-tree-sha1 = "1808761d63f8c4d98972b20e405519868e832633"
+libc = "msvcrt"
 os = "windows"
 
     [[mpg123.download]]
-    sha256 = "e5f507028436944735df22fbf97a16bde0b93d173c8bcdbf260058c0ac7b414d"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.i686-w64-mingw32.tar.gz"
+    sha256 = "4612f8c7a20d53ee097e073493035fb3711b9f6d8060082cf12a8f9c4dc1c899"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.i686-w64-mingw32.tar.gz"
 [[mpg123]]
 arch = "powerpc64le"
-git-tree-sha1 = "e58433202fbd56d1885c0267bb22131f5f29a5bc"
+git-tree-sha1 = "222718c8312d6d65b18f708b573f1b3324e19fa2"
 libc = "glibc"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "1048a60e776f85d48a3c5ff9ad4b1993dbdb1c757a9edb9c2cf9fda131f17be4"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "7b2d5c463c91bf477c0841dd97220bdb1206c303259230e7407eb5e9732e3c5e"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.powerpc64le-linux-gnu.tar.gz"
 [[mpg123]]
 arch = "riscv64"
-git-tree-sha1 = "c74ae2db98dd49901af5027d92d5553e4ff4ef72"
+git-tree-sha1 = "d8846289c17c2dc7a1d20be6ec8c32f10d900327"
 libc = "glibc"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "836da2f5b625a86f2ee675c76255f1c7503b4aee3a7b2d79e7b2cb30fe9b3524"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.riscv64-linux-gnu.tar.gz"
+    sha256 = "801e268f16756f2ffe0573d29e00b101dad50daf02e8b8ba517acf6002afd608"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.riscv64-linux-gnu.tar.gz"
 [[mpg123]]
 arch = "x86_64"
-git-tree-sha1 = "572f39d9742db3b9c47755f3f129a86c685e8ade"
+git-tree-sha1 = "5150ea0a5444c89fc24ca3adec39af67d9a46953"
 os = "macos"
+os_version = "14.0.0"
 
     [[mpg123.download]]
-    sha256 = "411d2a033f3b2f162093ed6f9802401d99a3191e932977f7d272d5a87a83a007"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.x86_64-apple-darwin.tar.gz"
+    sha256 = "09c6c89cb3b8d717ca15dc35d3a538b0ea2bf0056a72892116415cd1d547a82b"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.x86_64-apple-darwin14.tar.gz"
 [[mpg123]]
 arch = "x86_64"
-git-tree-sha1 = "cdd6c6ed17cfa282350ccf917c34e25babf69b01"
+git-tree-sha1 = "619f33587014dcfa12ac8ba7318e8297d5797b4e"
 libc = "glibc"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "7ec990fec0dc40f1d0cad34c57e76b9edd1ce763783c41b974c9ce51ab79f33d"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.x86_64-linux-gnu.tar.gz"
+    sha256 = "9a8ec168183b9aebcc29db53811e57974b274961cd440bc05ba21080abc1046e"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.x86_64-linux-gnu.tar.gz"
 [[mpg123]]
 arch = "x86_64"
-git-tree-sha1 = "86e6d56b2d8c0bfa54d839fd474f1f147e32065f"
+git-tree-sha1 = "789ac254753c789f6764d119f7ffe1a5b70dfda3"
 libc = "musl"
 os = "linux"
 
     [[mpg123.download]]
-    sha256 = "393180acccb2746ea203bbb8d1a5d9e44399fedda5403893c9c7c10e44d15d42"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.x86_64-linux-musl.tar.gz"
+    sha256 = "d566605dbfa13c9a5562d5da8d69f1b84fa93958a87b19b5feb9bc0def739fd6"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.x86_64-linux-musl.tar.gz"
 [[mpg123]]
 arch = "x86_64"
-git-tree-sha1 = "86fb035fa15db5bc23575ed740120e27fff67e5c"
+git-tree-sha1 = "bddee04aa30cdb5879175cbf0fbec29f1a94b113"
 os = "freebsd"
+os_version = "14.1.0"
 
     [[mpg123.download]]
-    sha256 = "20b3d76823365b1eff0f4e9acf21ba97be62facea9734fe616489fe698665cfd"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "9fa1070611e452d805f3dc23340b05c8ca485acd3ba20b6f64c34679f318924a"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.x86_64-unknown-freebsd14.1.tar.gz"
 [[mpg123]]
 arch = "x86_64"
-git-tree-sha1 = "22c2b59163d0e25bbc39d43f778300f7cfd6dcae"
+git-tree-sha1 = "c81569aa3e8468c8dccd8010ba1c5346d79bc22c"
+libc = "msvcrt"
 os = "windows"
 
     [[mpg123.download]]
-    sha256 = "eb14f92a97743f119321016a1040d713db8320e5356e352e26e4d7d978dc1ca5"
-    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.33.7+0/mpg123.v1.33.7.x86_64-w64-mingw32.tar.gz"
+    sha256 = "914b7430495055d7bd759ac0b21fa4a81b4faf6b752f622aa79f849bdf66a599"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123.v1.34.0.x86_64-w64-mingw32.tar.gz"
+
+[[mpg123-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "c8f19dfcdafb8c82f6569a0fa344bd25e1de95cd"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[mpg123-build_log.download]]
+    sha256 = "c5f859f537b68f1a922dbc92046330c6f54c0891abda72199a0bb0ad1ae7524f"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.aarch64-apple-darwin20.tar.gz"
+[[mpg123-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "1a937ab8934cbdfc9f7ac67cd43fdaedee641b4b"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "3540bf00403e4beec3cad9a86ee478e243af1850b457684667fbe76bbe822586"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.aarch64-linux-gnu.tar.gz"
+[[mpg123-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "85434a1b451b20885e99fb4e591748316f8ac002"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "4f0ca3e24367c1b512476d5d96cc671b30bf931dad1cdcfc7afa437daed839db"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.aarch64-linux-musl.tar.gz"
+[[mpg123-build_log]]
+arch = "aarch64"
+git-tree-sha1 = "ced4e79903e1e98d8c731a32b91f8d69e96e5769"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[mpg123-build_log.download]]
+    sha256 = "272a7d8edf0da36a690fa98c9c4fe68ba45283224bb11ac28ba56e7012dabb48"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[mpg123-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "efa872b3940d3392c42384932985204e9c1d63a2"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "7411415c8cf0f8f51e910ac6b5bf719f0a637bee34e1fc58390fe3031b648a07"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.armv6l-linux-gnueabihf.tar.gz"
+[[mpg123-build_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "9a4ad8b71bcd0ecce9cc595b5d3db9091fe5e4df"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "176f20bca32b6998d21fe8891b25837389c69bfe60e6bb5e3251050c19ffea6b"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.armv6l-linux-musleabihf.tar.gz"
+[[mpg123-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "ebb12ca13cfb8ae658372a6cde0d54c652ca94ab"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "82ba3d156de4aac477104ff9bdfbf95f00ddf3821b31fbf441729d7c8a3e901c"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.armv7l-linux-gnueabihf.tar.gz"
+[[mpg123-build_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "40f15ccf17e5759b4a98aade144721f209baa12c"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "128aa089bd5cecc5f0681a1e66f98ceed9255f7b16cd4755c8aaa81019e0e52c"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.armv7l-linux-musleabihf.tar.gz"
+[[mpg123-build_log]]
+arch = "i686"
+git-tree-sha1 = "a19be6de1c04016babace986f32be3d5e51b4c8b"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "578f4097cb19cf9d79d4dd380ab612f8498bc021b89197ab445c2109cc0126d9"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.i686-linux-gnu.tar.gz"
+[[mpg123-build_log]]
+arch = "i686"
+git-tree-sha1 = "9da015a6c28345d4f3be74d6f6ac0507474ab3da"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "fd6bffc846e39f8052fd1773bc4eae244ca32c4ebfe2740e2d270350cea37cfa"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.i686-linux-musl.tar.gz"
+[[mpg123-build_log]]
+arch = "i686"
+git-tree-sha1 = "f38d9a9bf6c21c74a789dc2cd07ae9d0f559d008"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[mpg123-build_log.download]]
+    sha256 = "c7480e55e6cd26a612268452591ad9e13deffdd92b79ee32bc0f1044a215d4ea"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.i686-w64-mingw32.tar.gz"
+[[mpg123-build_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "04c6dbc559e63710b3e1497a940f55e6f6272aea"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "1b1e367773ef969caab2b5f779fad9587dd661bfc8b07f28c88466ca43397793"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.powerpc64le-linux-gnu.tar.gz"
+[[mpg123-build_log]]
+arch = "riscv64"
+git-tree-sha1 = "084244efd98159c0380502267799cabe87f27692"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "f13d057bbcf08f8dcb6f4381c2c4da677b2f6e8819ccccda87c1116d0a5b20b5"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.riscv64-linux-gnu.tar.gz"
+[[mpg123-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "e702e3f18ca1bbb2a3e14bfd7272281f19f983a8"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[mpg123-build_log.download]]
+    sha256 = "ef6310d52a3600f82f176f9b010f62e7006a6ee6bd35870b90f9c7c0399e778b"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.x86_64-apple-darwin14.tar.gz"
+[[mpg123-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "01ca4c221adfb9aa9e0845cd36192fb4e304f9f2"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "b54d00a6852e08c1d3c96c069bc345435a64aaa096499e7e8c76cceec1278353"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.x86_64-linux-gnu.tar.gz"
+[[mpg123-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "b6345bfc5ced880894ff5b231d81284ace72859c"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[mpg123-build_log.download]]
+    sha256 = "43b5b0bbdea5cdf2b726ba8e1a3f4f276d837b31332408c94911c2c7e4fb38ed"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.x86_64-linux-musl.tar.gz"
+[[mpg123-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "6a19fa2ce4b7405fa015e46b3e158a607c7c68d8"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[mpg123-build_log.download]]
+    sha256 = "6c579b3d533c2573df12be021a3da5bcc3ef8d98f3ac48e3ff26bd412ab58e4c"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[mpg123-build_log]]
+arch = "x86_64"
+git-tree-sha1 = "4c9ba2fc9d001330241aed4e63bd562b8071d93f"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[mpg123-build_log.download]]
+    sha256 = "72d9b4f281b83d065ca6fd872320e3dae5c008c406084e06fc675e87617455f7"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-build_log.v1.34.0.x86_64-w64-mingw32.tar.gz"
+
+[[mpg123-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "d8a567bb55f9b524dab1d6d35311a746fb40b7e0"
+lazy = true
+os = "macos"
+os_version = "20.0.0"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "d160a40d888517abe14b6a9c29f6384380154dcba56b82ec6e4d6ace9566282a"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.aarch64-apple-darwin20.tar.gz"
+[[mpg123-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "440dbad17d095fe1befcc82d9044c71bf2517cb7"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "09accfdb10d68fa56cd465c089137784e021f39da1dbe38d74db159bb33f5596"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.aarch64-linux-gnu.tar.gz"
+[[mpg123-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "59a6815c3b7c4a9a25b572ec6a64440ebf8cbb80"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "7a4cae90dc8e6a3e916110c72c854ec0e98aa71e80fda544aef37d03009589be"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.aarch64-linux-musl.tar.gz"
+[[mpg123-extract_log]]
+arch = "aarch64"
+git-tree-sha1 = "eb4ae6dd76475facbf9345fb025eec005c02538f"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "0f3f6e48ed8f0f59ddfee245801260dcd3fd6cafb9fd72f4b4636b790ae1cbf5"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.aarch64-unknown-freebsd14.1.tar.gz"
+[[mpg123-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "62bed51a50d3b54891074ae8b657153af46dac4d"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "ca99b59cfc56f2456262ba1b96f0e39719132c65df79356fcc817e592b6dfa34"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.armv6l-linux-gnueabihf.tar.gz"
+[[mpg123-extract_log]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "3a210649bd8d3d27fd1a540602a57e890da6254e"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "dc2b02b311f729ea5367fbc6309a020df403476ab11ddeb53f853ccf3c561e87"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.armv6l-linux-musleabihf.tar.gz"
+[[mpg123-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "6e36f7b355fdb129a143a393747342fe95b68c5d"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "6e34d0aaf5edff77526ce7f7673ed6f65ed45efd91ae8af04b3e9672e88f57dd"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.armv7l-linux-gnueabihf.tar.gz"
+[[mpg123-extract_log]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "923de03e34ea5336de2347cfe4d14c989e450b5c"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "b4a68edc0ff92270c89aa15e7aa86253325c956b53bb45b426aa1b919ae5c4bc"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.armv7l-linux-musleabihf.tar.gz"
+[[mpg123-extract_log]]
+arch = "i686"
+git-tree-sha1 = "3d51d3e0e3ad93fb1587a30a53fe231c0727886f"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "f5fef3b8bfc99fea139c2a6931014a5e605a23a261dbaeb66a70adf27cebe724"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.i686-linux-gnu.tar.gz"
+[[mpg123-extract_log]]
+arch = "i686"
+git-tree-sha1 = "9c4b62dfd5f976cabe960cd6a17a7cb9f63fbfbd"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "2e711f21d38d4e705eb4a39a23679dc9e8c07b8122da8d516d497ac18f2ab54d"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.i686-linux-musl.tar.gz"
+[[mpg123-extract_log]]
+arch = "i686"
+git-tree-sha1 = "42a6fdd24dfb8656bca54f98d99eec06248eafac"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "4abfb4b673d3a67a6976a4ceba98737d196497c466d4ba6bee42c46a41672727"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.i686-w64-mingw32.tar.gz"
+[[mpg123-extract_log]]
+arch = "powerpc64le"
+git-tree-sha1 = "9f212c4f4861fa934c98d9049c902cdab2b010e1"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "5f2adfa79d51d98da0d44d1c3e0cf4b5e09d2d39dbb5c164c0e0ec454c6b7188"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.powerpc64le-linux-gnu.tar.gz"
+[[mpg123-extract_log]]
+arch = "riscv64"
+git-tree-sha1 = "974279a1d40c8757e92d475eedd685373f690281"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "c85e044214141496e992e248cdb6aa46b5b0d1d6b5eef62f4a9c3280dedc257a"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.riscv64-linux-gnu.tar.gz"
+[[mpg123-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "6d21aec752455e477916c85e8548ea8a60ca38c2"
+lazy = true
+os = "macos"
+os_version = "14.0.0"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "b3c31773384e0650b80292b4f3f78c00d105c58656e66f69a866962bd7a08b15"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.x86_64-apple-darwin14.tar.gz"
+[[mpg123-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "2e85a11f0688aa55aac91d1205bd18fba3812251"
+lazy = true
+libc = "glibc"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "b451b188b760b32bb8e1e8a1e22273e6bf208f60cab5e876d74e410a20cee9be"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.x86_64-linux-gnu.tar.gz"
+[[mpg123-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "0872da182e00f9521d488cbf39c832906f704aad"
+lazy = true
+libc = "musl"
+os = "linux"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "b2cecf52d8028edafc1c3170599c464e139cdc06122a33f79d20f5a6ced2ce16"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.x86_64-linux-musl.tar.gz"
+[[mpg123-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "8039e1222e8e2c385674b2c6876624929a16bb43"
+lazy = true
+os = "freebsd"
+os_version = "14.1.0"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "c811ff807e5006dcddee4d5138401b886053f3791f6e30eb86376a8d64b6f6aa"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.x86_64-unknown-freebsd14.1.tar.gz"
+[[mpg123-extract_log]]
+arch = "x86_64"
+git-tree-sha1 = "143ecb179f25e8654043f459e62265079b4f279f"
+lazy = true
+libc = "msvcrt"
+os = "windows"
+
+    [[mpg123-extract_log.download]]
+    sha256 = "3694dfde845a19d26064bd8f4e976f365f5b196021509b85e0a8466db49a6c95"
+    url = "https://github.com/JuliaBinaryWrappers/mpg123_jll.jl/releases/download/mpg123-v1.34.0/mpg123-extract_log.v1.34.0.x86_64-w64-mingw32.tar.gz"
